@@ -20,7 +20,7 @@ variable "vsphere_server" {
 variable "vsphere_datacenter" {
   description = "vCenter 数据中心的名称"
   # 请根据你的实际情况修改
-  default     = "Lanxijun" 
+  default     = "LanxiJun" 
 }
 
 variable "vsphere_resource_pool" {
