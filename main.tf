@@ -5,7 +5,7 @@ resource "vsphere_virtual_machine" "k8s_node" {
   name             = "k8s-node-${count.index + 1}"
   resource_pool_id = data.vsphere_resource_pool.pool.id
   datastore_id     = data.vsphere_datastore.datastore.id
-  folder           = "CBQ/k8s"
+  folder           = "CBQ/k"
   firmware = "efi"
   num_cpus = 2
   memory   = 4096

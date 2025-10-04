@@ -1,0 +1,16 @@
+# Terraform 状态文件，可能包含敏感信息，由 Terraform 自动管理
+*.tfstate
+*.tfstate.backup
+
+# Terraform provider 插件和模块，可以通过 terraform init 重新生成
+.terraform/
+
+# Terraform 计划文件，是临时文件
+*.tfplan
+
+# 崩溃日志文件
+crash.log
+
+# 包含敏感信息的变量文件（一种良好的实践）
+*.secret.tfvars
+*.tfvars.json
